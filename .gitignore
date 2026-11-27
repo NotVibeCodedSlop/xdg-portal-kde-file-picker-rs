@@ -1,0 +1,9 @@
+# Rust / Cargo
+/target/
+
+# makepkg & CMake build artifacts (keep Rust source)
+/pkg/
+/src/*
+!/src/main.rs
+*.pkg.tar*
+*.log
